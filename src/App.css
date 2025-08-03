@@ -1,0 +1,123 @@
+ 
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #000114, #000328);
+  color: #ffffff;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.bmi-container {
+  background-color: #000328;
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 153, 255, 0.5);
+  text-align: center;
+  width: 750px;
+  max-width: 90%;
+}
+
+
+.bmi-title {
+  font-size: 2.5rem;
+  color: #66ccff;
+  margin-bottom: 20px;
+}
+
+.glow-text {
+  text-shadow: 0 0 8px #3399ff;
+}
+
+
+.gender-dropdown {
+  padding: 12px;
+  border-radius: 8px;
+  border: 2px solid #3399ff;
+  font-size: 1rem;
+  margin-bottom: 30px;
+  width: 200px;
+  background: #01081c;
+  color: #ffffff;
+  outline: none;
+  box-shadow: 0 0 10px #3399ff;
+}
+
+
+.range-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.slider-section {
+  flex: 1 1 45%;
+  margin: 20px 0;
+  text-align: left;
+}
+
+.slider-label {
+  display: block;
+  font-weight: bold;
+  color: #66ccff;
+  margin-bottom: 8px;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: #3399ff;
+}
+
+.slider-value {
+  color: #b3e5fc;
+  font-weight: bold;
+  margin-top: 5px;
+  font-size: 1.1rem;
+  text-align: right;
+}
+
+.calculate-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(90deg, #3399ff, #66ccff);
+  color: #000;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 30px;
+  box-shadow: 0 0 20px #3399ff;
+  transition: transform 0.2s ease;
+}
+
+.calculate-btn:hover {
+  transform: scale(1.05);
+  background: #007bff;
+}
+
+/* BMI Result */
+.bmi-result {
+  margin-top: 25px;
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #99ccff;
+  text-shadow: 0 0 10px #66ccff;
+}
+
+.bmi-category {
+  margin-top: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #ffffff;
+  background: #0056b3;
+  border-radius: 6px;
+  padding: 8px 16px;
+  display: inline-block;
+  box-shadow: 0 0 8px #66ccff;
+}
